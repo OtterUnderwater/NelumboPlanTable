@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlanTable", "PlanTable\PlanTable.csproj", "{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlanTable.WinForms", "PlanTable.WinForms\PlanTable.WinForms.csproj", "{157BCF26-9CE8-4DA0-9A8B-C7A8AA82D8E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlanTableTest", "PlanTableTest\PlanTableTest.csproj", "{3269AEB1-C99F-4A5D-9012-67D3960D8A68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}.Release|Any CPU.Build.0 = Release|Any CPU
+		{157BCF26-9CE8-4DA0-9A8B-C7A8AA82D8E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{157BCF26-9CE8-4DA0-9A8B-C7A8AA82D8E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{157BCF26-9CE8-4DA0-9A8B-C7A8AA82D8E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{157BCF26-9CE8-4DA0-9A8B-C7A8AA82D8E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3269AEB1-C99F-4A5D-9012-67D3960D8A68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3269AEB1-C99F-4A5D-9012-67D3960D8A68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3269AEB1-C99F-4A5D-9012-67D3960D8A68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3269AEB1-C99F-4A5D-9012-67D3960D8A68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4A70E1E-0F50-43D7-BC3C-B00C49500EE8}
+	EndGlobalSection
+EndGlobal
