@@ -18,7 +18,7 @@ namespace PlanTable.Helper
                 Header = "Этап",
                 Binding = new Binding("ProdPlanName"),
                 IsReadOnly = true,
-                Width = 200
+                Width = new DataGridLength(1, DataGridLengthUnitType.Star)
             };
             var stageCellStyle = new Style(typeof(DataGridCell));
             stageCellStyle.Setters.Add(new Setter(ToolTipService.ToolTipProperty,
@@ -33,7 +33,14 @@ namespace PlanTable.Helper
                 {
                     Header = order.OrderName,
                     Width = 200,
-                    CellTemplate = CreateCellTemplate(order.OrderID)
+                    CellTemplate = CreateCellTemplate(order.OrderID),
+                    CellStyle = new Style(typeof(DataGridCell))
+                    {
+                        Setters = {
+                            new Setter(Border.BorderThicknessProperty, new Thickness(0)),
+                            new Setter(Border.BorderBrushProperty, Brushes.Transparent)
+                        }
+                    }
                 };
                 grid.Columns.Add(column);
             }
@@ -48,8 +55,8 @@ namespace PlanTable.Helper
             {
                 Converter = new PlanDataToCellDataConverter()
             };
-            multiBinding.Bindings.Add(new Binding());                          // сам PlanData
-            multiBinding.Bindings.Add(new Binding { Source = orderId });      // OrderID
+            multiBinding.Bindings.Add(new Binding());
+            multiBinding.Bindings.Add(new Binding { Source = orderId });
 
             presenter.SetBinding(ContentPresenter.ContentProperty, multiBinding);
             presenter.SetValue(ContentPresenter.ContentTemplateProperty, GetCellDataTemplate());
@@ -62,11 +69,10 @@ namespace PlanTable.Helper
         {
             var template = new DataTemplate();
 
-            // Корневой элемент Border – для фона
             var border = new FrameworkElementFactory(typeof(Border));
             border.SetValue(Border.PaddingProperty, new Thickness(2));
+            border.SetValue(Border.BorderThicknessProperty, new Thickness(0));
 
-            // StackPanel с текстовыми блоками
             var stack = new FrameworkElementFactory(typeof(StackPanel));
             stack.SetValue(StackPanel.OrientationProperty, Orientation.Vertical);
 
@@ -77,10 +83,8 @@ namespace PlanTable.Helper
             border.AppendChild(stack);
             template.VisualTree = border;
 
-            // Стиль для Border
             var style = new Style(typeof(Border));
 
-            // Триггеры статуса (фон)
             style.Triggers.Add(CreateStatusTrigger("Выполнен", Brushes.LightGreen));
             style.Triggers.Add(CreateStatusTrigger("В работе", Brushes.LightYellow));
             style.Triggers.Add(CreateStatusTrigger("План", Brushes.LightBlue));
@@ -94,7 +98,6 @@ namespace PlanTable.Helper
             overdueTrigger.Setters.Add(new Setter(TextElement.ForegroundProperty, Brushes.Red));
             style.Triggers.Add(overdueTrigger);
 
-            // Если ячейка null – скрываем весь Border
             var nullTrigger = new DataTrigger
             {
                 Binding = new Binding("."),
@@ -102,6 +105,13 @@ namespace PlanTable.Helper
             };
             nullTrigger.Setters.Add(new Setter(Border.VisibilityProperty, Visibility.Collapsed));
             style.Triggers.Add(nullTrigger);
+
+            var emptyTrigger = new MultiDataTrigger();
+            emptyTrigger.Conditions.Add(new Condition(new Binding("PercentWorkshop"), 0));
+            emptyTrigger.Conditions.Add(new Condition(new Binding("PercentStock"), 0));
+            emptyTrigger.Conditions.Add(new Condition(new Binding("PercentDeficit"), 0));
+            emptyTrigger.Setters.Add(new Setter(Border.VisibilityProperty, Visibility.Collapsed));
+            style.Triggers.Add(emptyTrigger);
 
             // Применяем стиль к Border
             border.SetValue(FrameworkElement.StyleProperty, style);

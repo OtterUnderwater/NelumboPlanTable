@@ -66,6 +66,9 @@
     <Compile Include="Helper\RelayCommand.cs" />
     <Compile Include="Models\Item.cs" />
     <Compile Include="Models\Order.cs" />
+    <Compile Include="SearchWindow.xaml.cs">
+      <DependentUpon>SearchWindow.xaml</DependentUpon>
+    </Compile>
     <Compile Include="Services\PlanRepository.cs" />
     <Compile Include="ViewModels\PlanVM.cs" />
     <Page Include="PlanControl.xaml">
@@ -77,6 +80,10 @@
       <DependentUpon>PlanControl.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
+    <Page Include="SearchWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs">

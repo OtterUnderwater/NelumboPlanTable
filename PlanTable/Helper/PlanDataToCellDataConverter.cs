@@ -45,9 +45,9 @@ namespace PlanTable.Helper
         {
             StatusName = plan.StatusName;
             PlanEndTime = plan.PlanEndTime;
-            PercentWorkshop = Math.Round((plan.OutQty) * 100, 1);
-            PercentStock = Math.Round((plan.FixQty) * 100, 1);
-            PercentDeficit = Math.Round((plan.NotOutQty) * 100, 1);
+            PercentWorkshop = Math.Round((plan.OutQty));
+            PercentStock = Math.Round((plan.FixQty));
+            PercentDeficit = Math.Round((plan.NotOutQty));
             IsOverdue = plan.PlanEndTime < DateTime.Today && plan.StatusName != "Готово";
         }
     }

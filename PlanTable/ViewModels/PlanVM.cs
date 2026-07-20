@@ -4,7 +4,6 @@ using PlanTable.Services;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
-using System.ComponentModel;
 using System.Linq;
 using System.Windows.Input;
 
@@ -24,7 +23,6 @@ namespace PlanTable
         private ObservableCollection<Order> _selectedOrders;
         private ObservableCollection<Item> _selectedItems;
 
-        // Строки таблицы — непосредственно PlanData
         private ObservableCollection<PlanData> _tableRows;
         private List<Order> _displayedOrders;
 
@@ -59,7 +57,6 @@ namespace PlanTable
             set { _displayedOrders = value; OnPropertyChanged(nameof(DisplayedOrders)); }
         }
 
-        // Теперь строки — это PlanData
         public ObservableCollection<PlanData> TableRows
         {
             get => _tableRows;
@@ -74,25 +71,29 @@ namespace PlanTable
 
             AllOrders = new ObservableCollection<Order>(_orders);
             AllItems = new ObservableCollection<Item>(_items);
-            SelectedOrders = new ObservableCollection<Order>(_orders);
-            SelectedItems = new ObservableCollection<Item>(_items);
+            SelectedOrders = new ObservableCollection<Order>();
+            SelectedItems = new ObservableCollection<Item>();
 
             ApplyFiltersCommand = new RelayCommand(ApplyFilters);
             ApplyFilters();
         }
 
-        private void ApplyFilters()
+        public void ApplyFilters()
         {
-            var selectedOrderIds = SelectedOrders.Select(o => o.OrderID).ToHashSet();
-            var selectedItemIds = SelectedItems.Select(i => i.ItemID).ToHashSet();
+            var selectedOrderIds = SelectedOrders.Any() ? SelectedOrders.Select(o => o.OrderID).ToHashSet() : null;
+            var selectedItemIds = SelectedItems.Any() ? SelectedItems.Select(i => i.ItemID).ToHashSet() : null;
 
-            var filteredPlanRows = _planrows.Where(p => selectedOrderIds.Contains(p.OrderID) && selectedItemIds.Contains(p.ItemID)).ToList();
+            var filteredPlanRows = _planrows.Where(p =>
+                (selectedOrderIds == null || selectedOrderIds.Contains(p.OrderID)) &&
+                (selectedItemIds == null || selectedItemIds.Contains(p.ItemID))
+            ).ToList();
 
-            var displayedOrders = _orders.Where(o => selectedOrderIds.Contains(o.OrderID) &&
-                            filteredPlanRows.Any(p => p.OrderID == o.OrderID)).ToList();
+            var displayedOrders = _orders.Where(o =>
+                (selectedOrderIds == null || selectedOrderIds.Contains(o.OrderID)) &&
+                filteredPlanRows.Any(p => p.OrderID == o.OrderID)
+            ).ToList();
             DisplayedOrders = displayedOrders;
 
-            // Просто присваиваем отфильтрованные PlanData
             TableRows = new ObservableCollection<PlanData>(filteredPlanRows);
             RaiseColumnsChanged();
         }

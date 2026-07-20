@@ -18,7 +18,7 @@ namespace PlanTable.WinForms
 
                 _elementHost = new ElementHost
                 {
-                    Dock = DockStyle.Left,
+                    Dock = DockStyle.Fill,
                     Name = "wpfHost"
                 };
                 _elementHost.Child = new PlanControl(parameters);

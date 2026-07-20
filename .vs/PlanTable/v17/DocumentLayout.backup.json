@@ -1,30 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\",
+  "WorkspaceRootPath": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\plantable\\plantable\\plancontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\plancontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\nelumboplantable\\plantable\\viewmodels\\planvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\viewmodels\\planvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\plantable\\plantable\\plancontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\nelumboplantable\\plantable\\searchwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\searchwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\nelumboplantable\\plantable\\searchwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\searchwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\nelumboplantable\\plantable\\plancontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\plancontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\plantable\\plantable\\helper\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\helper\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\plantable\\plantable\\helper\\plandatatocelldataconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\helper\\plandatatocelldataconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\plantable\\plantable\\helper\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\helper\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\plantable\\plantable\\helper\\columnbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\helper\\columnbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|c:\\users\\prog01\\source\\repos\\nelumboplantable\\plantable\\plancontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9F1D4FE3-1C8C-47E5-9152-E605DC0EA935}|PlanTable\\PlanTable.csproj|solutionrelative:plantable\\plancontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,83 +30,69 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PlanControl.xaml",
-              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\PlanControl.xaml",
-              "RelativeDocumentMoniker": "PlanTable\\PlanControl.xaml",
-              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\PlanControl.xaml",
-              "RelativeToolTip": "PlanTable\\PlanControl.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-07-18T23:24:41.378Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ColumnBuilder.cs",
-              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\ColumnBuilder.cs",
-              "RelativeDocumentMoniker": "PlanTable\\Helper\\ColumnBuilder.cs",
-              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\ColumnBuilder.cs",
-              "RelativeToolTip": "PlanTable\\Helper\\ColumnBuilder.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwBkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-18T23:23:39.134Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ObservableObject.cs",
-              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\ObservableObject.cs",
-              "RelativeDocumentMoniker": "PlanTable\\Helper\\ObservableObject.cs",
-              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\ObservableObject.cs",
-              "RelativeToolTip": "PlanTable\\Helper\\ObservableObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-18T23:23:37.633Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PlanDataToCellDataConverter.cs",
-              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\PlanDataToCellDataConverter.cs",
-              "RelativeDocumentMoniker": "PlanTable\\Helper\\PlanDataToCellDataConverter.cs",
-              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\PlanDataToCellDataConverter.cs",
-              "RelativeToolTip": "PlanTable\\Helper\\PlanDataToCellDataConverter.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-18T23:23:34.99Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "RelayCommand.cs",
-              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\RelayCommand.cs",
-              "RelativeDocumentMoniker": "PlanTable\\Helper\\RelayCommand.cs",
-              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\Helper\\RelayCommand.cs",
-              "RelativeToolTip": "PlanTable\\Helper\\RelayCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "SearchWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\SearchWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PlanTable\\SearchWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\SearchWindow.xaml.cs",
+              "RelativeToolTip": "PlanTable\\SearchWindow.xaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEIAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-18T23:23:33.943Z",
+              "WhenOpened": "2026-07-20T08:52:35.247Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "SearchWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\SearchWindow.xaml",
+              "RelativeDocumentMoniker": "PlanTable\\SearchWindow.xaml",
+              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\SearchWindow.xaml",
+              "RelativeToolTip": "PlanTable\\SearchWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-20T08:50:12.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "PlanControl.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\PlanControl.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\PlanControl.xaml.cs",
               "RelativeDocumentMoniker": "PlanTable\\PlanControl.xaml.cs",
-              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\PlanTable\\PlanTable\\PlanControl.xaml.cs",
+              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\PlanControl.xaml.cs",
               "RelativeToolTip": "PlanTable\\PlanControl.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowDUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-18T23:14:40.046Z",
+              "WhenOpened": "2026-07-20T08:33:22.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlanVM.cs",
+              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\ViewModels\\PlanVM.cs",
+              "RelativeDocumentMoniker": "PlanTable\\ViewModels\\PlanVM.cs",
+              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\ViewModels\\PlanVM.cs",
+              "RelativeToolTip": "PlanTable\\ViewModels\\PlanVM.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T08:30:43.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlanControl.xaml",
+              "DocumentMoniker": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\PlanControl.xaml",
+              "RelativeDocumentMoniker": "PlanTable\\PlanControl.xaml",
+              "ToolTip": "C:\\Users\\Prog01\\source\\repos\\NelumboPlanTable\\PlanTable\\PlanControl.xaml",
+              "RelativeToolTip": "PlanTable\\PlanControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-20T06:58:33.854Z",
               "EditorCaption": ""
             }
           ]
